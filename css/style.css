@@ -3,8 +3,8 @@
     --secondaryText: rgba(207, 173, 221, 1);
     --primary: rgba(156, 39, 176, .60);
     --secondary: rgb(235, 208, 246); 
-    --buttonHover: rgba(204, 119, 219, 0.4);
-    --smallButtonHover: rgba(225, 176, 255, 0.25);
+    --buttonHover: rgba(92, 35, 102, 0.4);
+    --smallButtonHover: rgba(115, 59, 150, 0.25);
 }
 
 html {
